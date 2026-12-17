@@ -220,7 +220,7 @@ dialog pre {
   h1 span { font-size: .44em; }
   .intro p { font-size: 16px; line-height: 1.6; }
   .intro p + p { margin-top: 13px; }
-  .contact { font-size: 14px; margin-top: 18px; flex-wrap: nowrap; gap: 8px; justify-content: space-between; }
+  .contact { font-size: 14px; margin-top: 18px; gap: 24px; }
   .contact .icon { font-size: 15px; }
   .section-head { padding-bottom: 14px; }
   #publications .section-head { align-items: flex-start; flex-direction: column; gap: 10px; }
