@@ -1,41 +1,23 @@
-# Minjian Zhang personal website
+# Minjian Zhang
 
-This is a lightweight static site designed to deploy cleanly on GitHub Pages.
+Static academic homepage for [minjian333.github.io](https://minjian333.github.io/). All layout, typography and publication filtering work without external services. No build step is required.
 
 ## Local preview
 
-From this folder, run:
+Open `index.html` directly, or serve this folder on the loopback interface for the Clipboard API.
 
-```bash
-python3 -m http.server 8000
+```sh
+python3 -m http.server 8147 --bind 127.0.0.1
 ```
 
-Then open `http://localhost:8000`.
+Visit [the local site](http://127.0.0.1:8147/). The development server does not publish any changes.
 
-## Deploy with GitHub Pages
+## Updating the site
 
-1. Create a GitHub repository, for example `minjianzhang.github.io`.
-2. Upload the contents of this folder to the repository root.
-3. In GitHub, open `Settings` > `Pages`.
-4. Under `Build and deployment`, choose `Deploy from a branch`.
-5. Select the `main` branch and the `/ (root)` folder.
-6. Wait for the site to publish. Your URL will usually be:
-   `https://minjianzhang.github.io/`
+- Edit the biography, links and experience in `index.html`. Keep the existing public CV path, `assets/cvMinjianZhang2026.pdf`, to preserve bookmarks.
+- Each paper in the `.papers` list has a venue, title, authors, links and a plain-text BibTeX entry in a `template`. Keep the entry with its paper. Mark a paper with `data-group="selected"`, `"published"` or `"preprint"`. The All filter includes every entry. With JavaScript disabled, all papers remain visible.
+- `site.js` controls the filters, citation dialog, theme and mobile navigation. The theme preference stays in local storage.
+- `styles.css` contains the layout and colors. The portrait is the original site asset.
+- Newsreader, DM Sans and Ma Shan Zheng are served locally under the SIL Open Font License. The license files accompany the fonts in `assets/fonts/`. The Ma Shan Zheng subset covers the Chinese name. Other characters fall back to installed fonts.
 
-## Add a custom domain later
-
-1. Buy a domain from any registrar you like.
-2. In GitHub Pages settings, set the custom domain.
-3. Point the domain's DNS records to GitHub Pages.
-4. If you want the domain committed in the repo, add a file named `CNAME`
-   containing only your domain name, for example:
-
-```text
-www.minjianzhang.com
-```
-
-## Notes
-
-- The current site uses your provided photo and CV PDF.
-- Contact info is intentionally minimal on the public page to reduce spam.
-- You can expand this with Google Scholar, publications pages, or a blog later.
+GitHub Pages serves the repository root on the publishing branch. Review the public PDF and local changes before publishing.

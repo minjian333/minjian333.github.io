@@ -1,7 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="MZ monogram">
-  <rect width="128" height="128" rx="30" fill="#7f3216" />
-  <path
-    d="M28 94V34h15l21 33 21-33h15v60H84V59L64 90 44 59v35H28Zm45 0v-12l24-31H74V34h27v12L77 82h25v12H73Z"
-    fill="#fff8f1"
-  />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 40" fill="none">
+  <path d="M3 34 12 6l8.5 20L37 6l-8 28L56 6H34m-5 28h22" stroke="#295ad8" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="51.5" cy="34" r="3.6" fill="#295ad8"/>
 </svg>
